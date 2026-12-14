@@ -1,7 +1,5 @@
 {
-  "rewrites": [
-    { "source": "/", "destination": "/public/index.html" },
-    { "source": "/styles.css", "destination": "/public/styles.css" },
-    { "source": "/app.js", "destination": "/public/app.js" }
-  ]
+  "name": "aratsik-ai-platform",
+  "version": "1.0.0",
+  "type": "module"
 }
